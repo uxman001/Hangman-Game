@@ -1,0 +1,4 @@
+# Hangman Game in Python
+
+This project is a text-based implementation of the classic Hangman game using Python. The game randomly selects a word from a predefined list, and the player must guess the word one letter at a time within a limited number of attempts. Correct guesses reveal the positions of the letters in the hidden word, while incorrect guesses reduce the remaining attempts. The game includes input validation to ensure users enter only single alphabetic characters and prevents duplicate guesses. This project demonstrates the use of Python concepts such as loops, conditional statements, lists, user input handling, string manipulation, and the random module, making it an excellent beginner-friendly project for understanding the fundamentals of programming and game logic.
+I also add comments in the code to understand this easily.
